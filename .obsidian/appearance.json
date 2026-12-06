@@ -9,5 +9,6 @@
   ],
   "textFontFamily": "FreeMono",
   "interfaceFontFamily": "Nimbus Mono PS",
-  "theme": "obsidian"
+  "theme": "obsidian",
+  "showRibbon": true
 }

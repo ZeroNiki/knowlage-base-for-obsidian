@@ -10,3 +10,5 @@ README.md
 .opencode
 copilot/
 35_live-strategy/
+# security audit notes: private, never pushed (vault is public)
+60_security/

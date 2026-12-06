@@ -17,5 +17,8 @@ banner_x: 0.49427
 - [[OS MOC]] — Linux, Arch, Vagrant
 - [[QA MOC]] — Тестирование, Инструменты
 
+## AI
+- [[AI MOC]] — Claude Code, модели, промпты, мой конфиг
+
 ## Others
 - [[Methodologies MOC]]

@@ -19,11 +19,15 @@ banner: "![[gruv-material-texture.png]]"
 > - **Docker:** [[Оркестрация]] | [[Docker MOC]] (вся база, Compose, Swarm, Hard Way — внутри)
 > - **Kubernetes (K3s):** [[Kubernetes MOC]] (K8s Hard Way, AdvKuberK3s, kubeadm, общие заметки — внутри)
 > - **Advanced (без своего MOC):** [[Кворум]], [[Tier III]], [[HA Proxy]], [[High Availability]], [[Kubernetes HA]], [[Сетевая архитектура Kubernetes]]
-> - **Proxy:** [[Proxy]]
+> - **Ingress и Proxy:** [[Kubernetes Ingress MOC]] (reverse proxy, Gateway API, Cilium, TLS — внутри)
 
 ##  Storage
 > [!example] Объектное хранилище (S3)
-> - **RustFS:** [[RustFS]]
+> - **RustFS:** [[RustFS]] (обзор и режимы) | [[RustFS — архитектура и хранение на диске]] | [[S3 API и подпись SigV4]]
+> - **Практика:** [[RustFS на стенде — установка и настройка]] | [[Go API для RustFS]]
+
+> [!info] Блочное хранилище в Kubernetes (CSI)
+> - **Локальные тома:** [[TopoLVM]] (динамические PV из LVM, Storage Capacity Tracking) | основа: [[LVM]]
 
 ##  Outline (стенд)
 > [!success] Self-hosted база знаний

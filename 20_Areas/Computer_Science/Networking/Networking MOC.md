@@ -15,7 +15,7 @@ banner: "![[gruv-material-texture.png]]"
 
 ## L2/L3 — Routing
 > [!abstract] Канальный и сетевой уровень
-> - [[Ethernet]] | [[MAC адрес]] | [[IP]] | [[IP Маршрутизация]] | [[IPv4 IPv6]] | [[NAT (Network Address Translation)]] | [[Протоколы маршрутизации]] | [[LAN и WLAN VLAN]]
+> - [[Ethernet]] | [[MAC адрес]] | [[ARP]] | [[IP]] | [[IP адреса и маски подсети]] | [[IP Маршрутизация]] | [[IPv4 IPv6]] | [[NAT (Network Address Translation)]] | [[iptables]] | [[Протоколы маршрутизации]] | [[LAN и WLAN VLAN]]
 
 ## Protocols
 > [!tip] Протоколы прикладного уровня

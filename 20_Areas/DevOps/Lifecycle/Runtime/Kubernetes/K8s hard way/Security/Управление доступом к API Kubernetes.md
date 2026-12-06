@@ -1,10 +1,10 @@
 ---
 tags:
-* k8s
-* security
-* rbac
-* cka
-* obsidian
+- k8s
+- security
+- rbac
+- cka
+- obsidian
 ---
 
 # Управление доступом к API Kubernetes: Аутентификация, Авторизация и Ролевая модель (RBAC)
@@ -178,6 +178,8 @@ RBAC построен на **Принципе наименьших привил�
 ### 2.1. Практика 1: Создание пользователя через X.509 + Certificates API (CSR)
 
 Выпуск пользовательских сертификатов через внутренний API Kubernetes (`CertificateSigningRequest`) позволяет предоставлять доступ без передачи закрытых ключей Root CA.
+
+> [!info] Подробно: [[Certificates API и CSR]] — как подписывает `kube-controller-manager`, signer'ы, `approve`/`deny`, kubeconfig для нового пользователя.
 
 #### Пошаговый алгоритм:
 

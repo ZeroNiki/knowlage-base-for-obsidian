@@ -116,3 +116,5 @@ lvcreate -L 500M -n lab_lv lab_vg
 1. Что такое **Physical Extent** и каков его стандартный размер?
 2. В чем разница между `lvextend` и `resize2fs`?
 3. Где LVM хранит бэкапы своих метаданных? (Ответ: `/etc/lvm/backup`)
+---
+См. также: [[TopoLVM]] (LVM как бэкенд для PV в Kubernetes)

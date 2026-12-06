@@ -641,5 +641,6 @@ kubectl delete -f /root/gateway-lab/nginx/
 - [Системные требования Cilium](https://docs.cilium.io/en/stable/operations/system_requirements/)
 - [Gateway API - официальный сайт](https://gateway-api.sigs.k8s.io/)
 - [[Kubernetes The Hard Way v2]]
-- [[Cilium]], [[Gateway API]], [[eBPF]], [[Envoy]], [[CNI]]
+- [[Cilium — архитектура]], [[Gateway API — модель и ресурсы]], [[Cilium LB-IPAM и L2 Announcements]], [[eBPF]], [[Envoy]], [[CNI]]
+- [[Kubernetes Ingress MOC]] | [[Cilium и Gateway API на kubeadm]] (то же на kubeadm)
 - [[Kubeproxy]]

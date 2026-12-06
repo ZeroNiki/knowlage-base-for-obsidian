@@ -24,14 +24,22 @@ banner: "![[gruv-material-texture.png]]"
 > - **Control Plane:** [[Управление компонентами control plane]]
 > - **Установка:** [[Установка и Troubleshooting]]
 
+## CKA
+> [!todo] Подготовка к экзамену
+> - **Скорость:** [[Быстрое решение задач CKA]] | [[Настройка терминала и vim для CKA]]
+> - **Сеть:** [[NetworkPolicy]] | [[DNS в Kubernetes и CoreDNS]] | [[Ingress vs Gateway API]]
+> - **Расширение API:** [[Custom controllers и Operator pattern]]
+> - **Storage:** [[TopoLVM]] (StorageClass, CSI, WaitForFirstConsumer на примере LVM)
+
 ## Resizing
 > [!tip] Автомасштабирование
 > - [[HPA]] | [[VPA]]
 
 ## Мой кластер
 > [!success] Практика: собственный кластер на kubeadm
-> - **Отчёт:** [[Отчёт о построении кластера]]
-> - **Компоненты:** [[Proxy]] | [[RustFS]]
+> - **Отчёт:** [[Стенд kubeadm с Cilium и proxy]]
+> - **Сеть и вход:** [[Kubernetes Ingress MOC]] | [[Cilium и Gateway API на kubeadm]] | [[nginx stream proxy перед Gateway]] | [[TLS для Gateway API со своим CA]]
+> - **Компоненты:** [[RustFS на стенде — установка и настройка]] | [[Go API для RustFS]] (приложение в кластере)
 
 ## Общие заметки
 > [!example] Базовые концепты и сравнения

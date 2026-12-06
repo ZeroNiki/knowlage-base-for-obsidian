@@ -14,7 +14,7 @@ banner: "![[gruv-material-texture.png]]"
 ## Cluster
 > [!abstract] Сборка кластера с нуля
 > - **Лабы:** [[Kubernetes The Hard Way v2]] | [[Kubernetes The Hard Way v1]]
-> - **Gateway API:** [[GatewayAPI]]
+> - **Gateway API:** [[Gateway API на Cilium (KTHW)]]
 
 ## Introduction
 > [!info] Компоненты control plane и worker-нод
@@ -24,11 +24,13 @@ banner: "![[gruv-material-texture.png]]"
 
 ## Networking
 > [!tip] Сетевой стек кластера
-> - [[Cilium]] | [[CNI]] | [[eBPF]] | [[Envoy]] | [[Gateway API]]
+> - [[Cilium — архитектура]] | [[CNI]] | [[eBPF]] | [[Envoy]] | [[Gateway API — модель и ресурсы]]
+> - **Вся тема входящего трафика:** [[Kubernetes Ingress MOC]]
 
 ## Security
 > [!warning] Безопасность кластера
 > - [[MTLS]] | [[Безопасность Podов и рабочих нагрузок в Kubernetes]] | [[Стандарты безопасности]] | [[Управление доступом к API Kubernetes]]
+> - **Сертификаты пользователей:** [[Certificates API и CSR]]
 
 ---
 См. также: [[Kubernetes MOC]]
